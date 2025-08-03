@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-commerce Platform Redesign - UI/UX Case Study">
+    <title>E-commerce Platform Redesign - Alex Morgan</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Alex Morgan</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#portfolio" class="nav-link">Portfolio</a>
+                <a href="index.html#services" class="nav-link">Services</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-content">
+                <div class="project-meta">
+                    <span class="project-category">Web Design</span>
+                    <span class="project-year">2024</span>
+                </div>
+                <h1 class="project-title">E-commerce Platform Redesign</h1>
+                <p class="project-subtitle">
+                    Complete redesign of an online shopping experience focusing on user journey optimization 
+                    and conversion rate improvement
+                </p>
+                <div class="project-details">
+                    <div class="detail-item">
+                        <strong>Role:</strong> Lead UI/UX Designer
+                    </div>
+                    <div class="detail-item">
+                        <strong>Duration:</strong> 3 months
+                    </div>
+                    <div class="detail-item">
+                        <strong>Team:</strong> 1 Designer, 2 Developers, 1 PM
+                    </div>
+                </div>
+            </div>
+            <div class="project-hero-image">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="E-commerce Platform">
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="project-section">
+        <div class="container">
+            <div class="section-grid">
+                <div class="content-area">
+                    <h2>Overview</h2>
+                    <p>
+                        The existing e-commerce platform was struggling with high bounce rates and low conversion rates. 
+                        Users were abandoning their shopping carts at an alarming rate of 78%, and the overall user 
+                        experience was fragmented and confusing.
+                    </p>
+                    <p>
+                        My task was to redesign the entire user experience, from product discovery to checkout completion, 
+                        while maintaining the brand identity and ensuring scalability for future growth.
+                    </p>
+                </div>
+                <div class="stats-sidebar">
+                    <div class="stat-card">
+                        <h3>78%</h3>
+                        <p>Cart Abandonment Rate</p>
+                        <span class="stat-type before">Before</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>34%</h3>
+                        <p>Cart Abandonment Rate</p>
+                        <span class="stat-type after">After</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section class="project-section bg-light">
+        <div class="container">
+            <h2 class="section-title">The Challenge</h2>
+            <div class="challenge-grid">
+                <div class="challenge-item">
+                    <div class="challenge-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Poor Product Discovery</h3>
+                    <p>Users struggled to find products they were looking for due to inadequate search and filtering options.</p>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Complex Checkout Process</h3>
+                    <p>The checkout flow had 7 steps with mandatory account creation, causing significant drop-offs.</p>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Poor Mobile Experience</h3>
+                    <p>The mobile version was not optimized, leading to poor usability on smartphones and tablets.</p>
+                </div>
+                <div class="challenge-item">
+                    <div class="challenge-icon">
+                        <i class="fas fa-trust"></i>
+                    </div>
+                    <h3>Lack of Trust Signals</h3>
+                    <p>Missing security badges, reviews, and return policies made users hesitant to complete purchases.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Discovery -->
+    <section class="project-section">
+        <div class="container">
+            <h2 class="section-title">Research & Discovery</h2>
+            <div class="research-content">
+                <div class="research-method">
+                    <h3>User Interviews</h3>
+                    <p>Conducted 15 user interviews to understand pain points and shopping behaviors.</p>
+                    <ul>
+                        <li>67% of users abandoned due to unexpected costs</li>
+                        <li>73% wanted guest checkout option</li>
+                        <li>89% relied on product reviews for purchase decisions</li>
+                    </ul>
+                </div>
+                <div class="research-method">
+                    <h3>Competitive Analysis</h3>
+                    <p>Analyzed 8 major e-commerce platforms to identify best practices and opportunities.</p>
+                    <ul>
+                        <li>Amazon's one-click checkout</li>
+                        <li>Shopify's mobile-first approach</li>
+                        <li>Etsy's trust-building elements</li>
+                    </ul>
+                </div>
+                <div class="research-method">
+                    <h3>Analytics Review</h3>
+                    <p>Deep dive into Google Analytics and heatmap data to identify drop-off points.</p>
+                    <ul>
+                        <li>45% exit rate on product pages</li>
+                        <li>78% cart abandonment rate</li>
+                        <li>23% mobile conversion rate vs 34% desktop</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Process -->
+    <section class="project-section bg-light">
+        <div class="container">
+            <h2 class="section-title">Design Process</h2>
+            <div class="process-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h3>User Journey Mapping</h3>
+                        <p>Created detailed user journey maps to identify all touchpoints and pain points in the shopping experience.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h3>Information Architecture</h3>
+                        <p>Restructured the site navigation and product categorization based on user mental models.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h3>Wireframing & Prototyping</h3>
+                        <p>Developed low-fidelity wireframes and interactive prototypes to test new concepts.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h3>Visual Design</h3>
+                        <p>Created high-fidelity designs with a focus on accessibility and mobile optimization.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">5</div>
+                    <div class="timeline-content">
+                        <h3>Usability Testing</h3>
+                        <p>Conducted multiple rounds of testing with 20+ users to validate design decisions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Solutions -->
+    <section class="project-section">
+        <div class="container">
+            <h2 class="section-title">Key Solutions</h2>
+            <div class="solutions-grid">
+                <div class="solution-item">
+                    <div class="solution-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=300&fit=crop" alt="Enhanced Search">
+                    </div>
+                    <div class="solution-content">
+                        <h3>Enhanced Search & Filtering</h3>
+                        <p>Implemented intelligent search with autocomplete, spell-check, and advanced filtering options. Added visual filters for color, size, and brand.</p>
+                    </div>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-image">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop" alt="Streamlined Checkout">
+                    </div>
+                    <div class="solution-content">
+                        <h3>Streamlined Checkout</h3>
+                        <p>Reduced checkout to 3 steps with guest option, progress indicators, and multiple payment methods including digital wallets.</p>
+                    </div>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop" alt="Mobile Optimization">
+                    </div>
+                    <div class="solution-content">
+                        <h3>Mobile-First Design</h3>
+                        <p>Redesigned with mobile-first approach, thumb-friendly navigation, and optimized for one-handed use.</p>
+                    </div>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=300&fit=crop" alt="Trust Elements">
+                    </div>
+                    <div class="solution-content">
+                        <h3>Trust & Security</h3>
+                        <p>Added security badges, customer reviews, clear return policy, and live chat support to build confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section class="project-section bg-light">
+        <div class="container">
+            <h2 class="section-title">Results & Impact</h2>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-number">+156%</div>
+                    <div class="result-label">Conversion Rate</div>
+                    <div class="result-description">From 2.1% to 5.4%</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">-44%</div>
+                    <div class="result-label">Cart Abandonment</div>
+                    <div class="result-description">From 78% to 34%</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">+89%</div>
+                    <div class="result-label">Mobile Conversions</div>
+                    <div class="result-description">From 23% to 43%</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">+234%</div>
+                    <div class="result-label">User Satisfaction</div>
+                    <div class="result-description">NPS score improved</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learnings -->
+    <section class="project-section">
+        <div class="container">
+            <h2 class="section-title">Key Learnings</h2>
+            <div class="learnings-content">
+                <div class="learning-item">
+                    <h3>User Research is Critical</h3>
+                    <p>The importance of understanding actual user behavior vs. assumptions. Data-driven decisions led to significantly better outcomes.</p>
+                </div>
+                <div class="learning-item">
+                    <h3>Mobile-First Approach</h3>
+                    <p>Starting with mobile constraints forced us to prioritize essential features and create a cleaner, more focused experience.</p>
+                </div>
+                <div class="learning-item">
+                    <h3>Iterative Testing</h3>
+                    <p>Regular usability testing throughout the process helped catch issues early and validate design decisions with real users.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <section class="project-navigation">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html#portfolio" class="nav-btn secondary">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Portfolio
+                </a>
+                <a href="project2.html" class="nav-btn primary">
+                    Next Project
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Alex Morgan. All rights reserved.</p>
+                <p>Crafted with ❤️ and lots of coffee</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
